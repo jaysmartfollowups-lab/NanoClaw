@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/mnt/c/Users/User/Desktop/Google Gravity Projects/Nano Gravity Agents/NanoClaw\" && timeout 5 node -e \"console.log\\('node ok'\\)\" 2>&1; echo \"Exit: $?\")",
+      "Bash(cd \"/mnt/c/Users/User/Desktop/Google Gravity Projects/Nano Gravity Agents/NanoClaw\" && timeout 10 npx tsx -e \"console.log\\('tsx ok'\\)\" 2>&1; echo \"Exit: $?\")",
+      "Bash(cd \"/mnt/c/Users/User/Desktop/Google Gravity Projects/Nano Gravity Agents/NanoClaw\" && timeout 15 node --input-type=module -e \"import\\('@whiskeysockets/baileys'\\).then\\(m => console.log\\('loaded', Object.keys\\(m\\).slice\\(0,3\\)\\)\\)\" 2>&1; echo \"Exit: $?\")",
+      "Bash(cd \"/mnt/c/Users/User/Desktop/Google Gravity Projects/Nano Gravity Agents/NanoClaw\" && rm -rf store/auth/ && npx tsx setup/index.ts --step whatsapp-auth -- --method qr-browser 2>&1 | tail -20)"
+    ]
+  }
+}

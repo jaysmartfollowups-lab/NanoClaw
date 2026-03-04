@@ -91,6 +91,13 @@ function buildVolumeMounts(
       containerPath: '/workspace/group',
       readonly: false,
     });
+
+    // Main gets direct access to the Antigravity Business OS memory
+    mounts.push({
+      hostPath: '/mnt/c/Users/User/Desktop/Google Gravity Projects/Nano Gravity Agents/business_os',
+      containerPath: '/workspace/business_os',
+      readonly: false,
+    });
   } else {
     // Other groups only get their own folder
     mounts.push({
